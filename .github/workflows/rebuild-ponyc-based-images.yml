@@ -320,6 +320,7 @@ jobs:
           - ponylang/msgpack
           - ponylang/multipart_mime
           - ponylang/peg
+          - ponylang/pony-playground
           - ponylang/pony-sync-helper
           - ponylang/ponyup
           - ponylang/postgres
