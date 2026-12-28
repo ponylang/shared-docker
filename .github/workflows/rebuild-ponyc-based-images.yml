@@ -298,7 +298,7 @@ jobs:
       - merge-standard-builder-with-libressl_4_2_1
       - merge-standard-builder-with-libressl_4_3_3
 
-    name: Send 'shared-docker-linux-builders-updated' event
+    name: Send 'shared-docker-builders-updated' event
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -306,6 +306,7 @@ jobs:
         repo:
           - ergl/pony-protobuf
           - ponylang/appdirs
+          - ponylang/changelog-bot-action
           - ponylang/changelog-tool
           - ponylang/cloudsmith-uploader
           - ponylang/corral
