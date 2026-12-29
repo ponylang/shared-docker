@@ -328,6 +328,7 @@ jobs:
           - ponylang/reactive_streams
           - ponylang/redis
           - ponylang/regex
+          - ponylang/release-notes-bot-action
           - ponylang/release-notes-reminder-bot-action
           - ponylang/semver
           - ponylang/templates
