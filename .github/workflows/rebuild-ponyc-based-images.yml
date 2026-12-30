@@ -335,6 +335,7 @@ jobs:
           - ponylang/stallion
           - ponylang/valbytes
           - ponylang/web_link
+          - ponylang/yaml
     steps:
       - name: Send
         # v2.1.1
@@ -391,7 +392,7 @@ jobs:
               shas="${shas:+${shas},}${digests}"
             fi
           done
-          echo "skip-shas=${shas}" >> $GITHUB_OUTPUT
+          echo "skip-shas=${shas}" >> "$GITHUB_OUTPUT"
       - name: Prune
         # v3.1.0
         uses: snok/container-retention-policy@d3bdcf5ce9b05f685154e4a16c39233b245e3d53
