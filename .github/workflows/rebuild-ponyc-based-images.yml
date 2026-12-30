@@ -312,6 +312,7 @@ jobs:
           - ponylang/corral
           - ponylang/crdt
           - ponylang/fork_join
+          - ponylang/github-labeler
           - ponylang/github_rest_api
           - ponylang/glob
           - ponylang/hobby
