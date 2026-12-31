@@ -331,6 +331,7 @@ jobs:
           - ponylang/regex
           - ponylang/release-notes-bot-action
           - ponylang/release-notes-reminder-bot-action
+          - ponylang/repository-dispatch
           - ponylang/semver
           - ponylang/templates
           - ponylang/stallion
